@@ -1,0 +1,31 @@
+
+dataset: LOLv1
+
+#### datasets
+datasets:
+  train:
+    dist: False
+#    root: /home/ps/znn/datasets/LLITDatasets/LOLv1/LOLdataset
+#    batch_size: 8
+    root: E:/低光增强相关文献代码/datasets/LOLv1/eval15/low
+    batch_size: 2
+    use_shuffle: true
+    n_workers: 1
+    use_flip: true
+    use_crop: true
+    patch_size: 96
+
+  val:
+    dist: False
+#    root: /home/ps/znn/datasets/LLITDatasets/LOLv1/LOLdataset
+    root: E:/低光增强相关文献代码/datasets/LOLv1/eval15/low
+    n_workers: 1
+    use_crop: true
+    batch_size: 1
+    copyMakeBorderT: 8
+    copyMakeBorderB: 8
+    copyMakeBorderL: 4
+    copyMakeBorderR: 4
+
+
+
